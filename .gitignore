@@ -1,3 +1,17 @@
+# Logs
+*.log
+logs/
+
+# Binaries
+sshfolio
+sshfolio_*
+
+# Dependencies & Environment
 .ssh
 .env
-node_modules
+.env.*
+*.local
+node_modules/
+
+# OS
+.DS_Store
